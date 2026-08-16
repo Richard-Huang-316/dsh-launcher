@@ -43,7 +43,7 @@
 
 ### 使用预编译 exe
 
-从最新 [GitHub Release](./releases) 下载 `DeepSeekHarness.exe`，双击运行；可选地在桌面创建快捷方式并使用 `assets/dsh-icon.ico` 作为图标。
+从最新 [GitHub Release](https://github.com/Richard-Huang-316/dsh-launcher/releases) 下载 `DeepSeekHarness.exe`，双击运行；可选地在桌面创建快捷方式并使用 `assets/dsh-icon.ico` 作为图标。
 
 ### 从源码构建
 

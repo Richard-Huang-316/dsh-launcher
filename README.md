@@ -43,7 +43,7 @@ Windows launcher for the [DeepSeek Harness](https://github.com/deepseek-ai/deeps
 
 ### Use a prebuilt executable
 
-Download `DeepSeekHarness.exe` from the latest [GitHub Release](./releases), then double-click it. Optionally create a desktop shortcut with `assets/dsh-icon.ico` as the icon.
+Download `DeepSeekHarness.exe` from the latest [GitHub Release](https://github.com/Richard-Huang-316/dsh-launcher/releases), then double-click it. Optionally create a desktop shortcut with `assets/dsh-icon.ico` as the icon.
 
 ### Build from source
 
