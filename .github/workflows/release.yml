@@ -1,0 +1,36 @@
+name: Release
+
+on:
+  push:
+    tags:
+      - 'v*'
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Build launcher
+        shell: pwsh
+        run: ./src/build.ps1 -IconPath ./assets/dsh-icon.ico
+
+      - name: Upload build artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: dsh-launcher
+          path: |
+            build/DeepSeekHarness.exe
+            build/DeepSeekHarness.ico
+
+      - name: Create GitHub Release
+        uses: softprops/action-gh-release@v2
+        with:
+          files: |
+            build/DeepSeekHarness.exe
+            build/DeepSeekHarness.ico
+          generate_release_notes: true
